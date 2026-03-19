@@ -8,7 +8,7 @@ A simple yet interactive form validation UI that provides instant feedback using
 👉 (Add your live link here if deployed on Vercel/Netlify)
 
 📸 Preview
-<p align="center"> <img src="https://via.placeholder.com/800x400?text=Project+Preview" width="100%" /> </p>
+https://nafisatabassumnusrat.github.io/Invalid-Input-Snake-/
 ✨ Features
 
 🚫 Real-time input validation
